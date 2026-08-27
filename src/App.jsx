@@ -4,3 +4,8 @@ function App() {
 
 
 export default App()
+
+
+function App() {
+    return <h1>Hello</h1>
+}
